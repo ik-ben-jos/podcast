@@ -6,11 +6,19 @@
     <description>Staalhard episodes</description>
     <language>nl-be</language>
     <image>
-      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/9ad16093-2300-4681-bfcc-b50800b33d0d/image.jpg</url>
+      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/555e6b7a-b982-4d52-b897-b50f0092ddca/image.jpg</url>
       <title>Staalhard</title>
       <link>https://www.willy.radio/programmas/staalhard</link>
     </image>
-    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/9ad16093-2300-4681-bfcc-b50800b33d0d/image.jpg" />
+    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/555e6b7a-b982-4d52-b897-b50f0092ddca/image.jpg" />
+    <item>
+      <title>Staalhard met Jasper De Petter (26/11/2026)</title>
+      <guid>555e6b7a-b982-4d52-b897-b50f0092ddca</guid>
+      <pubDate>Fri, 27 Nov 2026 09:26:43 +0000</pubDate>
+      <link>https://omny.fm/shows/staalhard/staalhard-met-jasper-de-petter-26-11-2026</link>
+      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/555e6b7a-b982-4d52-b897-b50f0092ddca/audio.mp3" type="audio/mpeg" />
+      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/555e6b7a-b982-4d52-b897-b50f0092ddca/image.jpg" />
+    </item>
     <item>
       <title>Staalhard met Jasper De Petter (19 november 2026)</title>
       <guid>9ad16093-2300-4681-bfcc-b50800b33d0d</guid>
@@ -1889,37 +1897,6 @@ Darkest Hour - Societal Bile
 Higher Power - Absolute.Bloom
 Stab - Respect The Name
 Slipknot - Sulfur</description>
-    </item>
-    <item>
-      <title>Staalhard met Andries Beckers (22/02 19u)</title>
-      <guid>b252884e-de18-41fd-9e23-b11e014acd31</guid>
-      <pubDate>Thu, 22 Feb 2024 20:18:26 +0000</pubDate>
-      <link>https://omny.fm/shows/staalhard/staalhard-met-andries-beckers-22-02-19u</link>
-      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/b252884e-de18-41fd-9e23-b11e014acd31/audio.mp3" type="audio/mpeg" />
-      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/b252884e-de18-41fd-9e23-b11e014acd31/image.jpg" />
-      <description>Slayer - Seasons in the Abyss 
-My Dying Bride - Thornwyck Hymn
-Danzig - Devil's Plaything
-Hippotraktor - Silver Tongue
-While She Sleeps - To The Flowers
-Campus - Thrash Life
-Comeback Kid - Disruption
-Doro - Heart in Pain
-High on Fire -Burning Down
-FEVER 333 - Ready Rock
-Wiegedood - FN Scar 16
-Aborted - Dreadbringer
-Immortal - Solarfoll
-Farsot - Nausea
-Vltimas - Invictus
-Ihsahn - The Distance Between Us
-Rotzak - Blind Vultures
-Witchorious - Monster
-Alestorm - Voyage of the Dead Marauder (feat. Patty Gurdy)
-Ronker - Slow Murder
-Fleddy Melculy - Pinker ( Live in Sin City)
-Chelsea Wolfe - Whispers In The Echo Chamber 
-Slayer - Postmortem</description>
     </item>
   </channel>
 </rss>
