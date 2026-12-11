@@ -6,11 +6,19 @@
     <description>Staalhard episodes</description>
     <language>nl-be</language>
     <image>
-      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/1b9da6e6-2367-417c-a06b-b5160099f234/image.jpg</url>
+      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/image.jpg</url>
       <title>Staalhard</title>
       <link>https://www.willy.radio/programmas/staalhard</link>
     </image>
-    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/1b9da6e6-2367-417c-a06b-b5160099f234/image.jpg" />
+    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/image.jpg" />
+    <item>
+      <title>Staalhard met Jasper De Petter (10/12/2026)</title>
+      <guid>49feaec6-a269-439f-a414-b51c0157f85b</guid>
+      <pubDate>Thu, 10 Dec 2026 21:06:20 +0000</pubDate>
+      <link>https://omny.fm/shows/staalhard/staalhard-met-jasper-de-petter-10-12-2026</link>
+      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/audio.mp3" type="audio/mpeg" />
+      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/image.jpg" />
+    </item>
     <item>
       <title>Staalhard met Jasper De Petter (03/12/2026)</title>
       <guid>1b9da6e6-2367-417c-a06b-b5160099f234</guid>
@@ -1841,37 +1849,6 @@ Meshuggah - Bleed
 Incubus - Pardon Me
 Slipknot - Duality
 Stake - The Calling</description>
-    </item>
-    <item>
-      <title>Staalhard met Andries Beckers (07/03 19U)</title>
-      <guid>0cec1d85-ace4-4cd7-a670-b12d0075b312</guid>
-      <pubDate>Fri, 08 Mar 2024 07:18:22 +0000</pubDate>
-      <link>https://omny.fm/shows/staalhard/staalhard-met-andries-beckers-07-03-19u</link>
-      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/0cec1d85-ace4-4cd7-a670-b12d0075b312/audio.mp3" type="audio/mpeg" />
-      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/0cec1d85-ace4-4cd7-a670-b12d0075b312/image.jpg" />
-      <description>Anthrax - Among The Living
-Ministry - New Religion
-Erra - Cure 
-Slaughter to Prevail - Conflict
-Firewind - Destiny Is Calling
-Metallica - Dyers Eve
-Pelican - Adrift
-Green Lung - Hunters in the Sky
-Big Big Train - Oblivion
-Kingdom of Sorrow - God's Law in the Devil's Land
-Accept - Humanoid
-Millhaven - Hellfire
-Celtic Frost - Into the Crypts of Rays
-Behemoth - Ov Fire and the Void
-Inter Arma - New Heaven
-Coffins - Forced Disorder
-XInvictusX - BBB
-Theraphosa - lust
-Illumishade - Here we Are
-Knives to a Gunfight - Suicide Cult
-KK's Priest - Keeper of the Graves
-Living Colour - Cult of Personality
-NIN - We're in this Together</description>
     </item>
   </channel>
 </rss>
