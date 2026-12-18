@@ -6,11 +6,19 @@
     <description>Staalhard episodes</description>
     <language>nl-be</language>
     <image>
-      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/image.jpg</url>
+      <url>https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/442629c1-e783-49b4-ab36-b52400a3f9d6/image.jpg</url>
       <title>Staalhard</title>
       <link>https://www.willy.radio/programmas/staalhard</link>
     </image>
-    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/49feaec6-a269-439f-a414-b51c0157f85b/image.jpg" />
+    <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/442629c1-e783-49b4-ab36-b52400a3f9d6/image.jpg" />
+    <item>
+      <title>Staalhard met Jasper De Petter (17/12/2026)</title>
+      <guid>442629c1-e783-49b4-ab36-b52400a3f9d6</guid>
+      <pubDate>Fri, 18 Dec 2026 10:12:21 +0000</pubDate>
+      <link>https://omny.fm/shows/staalhard/staalhard-met-jasper-de-petter-17-12-2026</link>
+      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/442629c1-e783-49b4-ab36-b52400a3f9d6/audio.mp3" type="audio/mpeg" />
+      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/442629c1-e783-49b4-ab36-b52400a3f9d6/image.jpg" />
+    </item>
     <item>
       <title>Staalhard met Jasper De Petter (10/12/2026)</title>
       <guid>49feaec6-a269-439f-a414-b51c0157f85b</guid>
@@ -1820,35 +1828,6 @@ Black Tusk - Dance On Your Grave
 Alice In Chains - Dam That RIver
 Machine Head - The Blood, The Sweat, The Tears
 My Lament - Dying of The Light </description>
-    </item>
-    <item>
-      <title>Staalhard "STAKE-Special" met Andries Beckers (14/03 19u)</title>
-      <guid>b26b35bf-516f-4c8f-b751-b133015506b9</guid>
-      <pubDate>Thu, 14 Mar 2024 20:49:21 +0000</pubDate>
-      <link>https://omny.fm/shows/staalhard/staalhard-stake-special-met-andries-beckers-14-03</link>
-      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/b26b35bf-516f-4c8f-b751-b133015506b9/audio.mp3" type="audio/mpeg" />
-      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/39eff9d5-43c6-4558-bb31-ac250092bf8c/b26b35bf-516f-4c8f-b751-b133015506b9/image.jpg" />
-      <description>Vandaag kiezen de mannen van STAKE de platen n.a.v. hun jubileum show die aangekondigd voor 1 november 2024 in Kortrijk. Alle tickets via stakeband.com
-
-Stake - Fuck My Anxiety 
-Korn - Rotting in Vain
-Mastodon - The Wolf is loose
-The Dillinger Escape Plan - Farewell, Mona Lisa
-Kylesa - Scapegoat
-Tool - Parabola
-3TEETH - Plutonomicon
-Deftones - My Own Summer
-Converge - Plagues
-Ghost - He is // Slipknot - Duality
-Melvins - The Bit
-Ho99o - War Is Hell
-High on Fire - Electric Messiah
-Cult of Luna, Julie Christmas - The Wreck of S.S. Needle
-Cave In - New Reality
-Meshuggah - Bleed
-Incubus - Pardon Me
-Slipknot - Duality
-Stake - The Calling</description>
     </item>
   </channel>
 </rss>
